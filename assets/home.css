@@ -1,0 +1,178 @@
+/* external-font-style-link */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* universal-styling */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins;
+}
+
+body{
+    background-color: #000;
+}
+
+/* my-navbar */
+nav{
+    display: flex;
+    background-color: #000;
+    height: 70px;
+    position: fixed;
+    width: 100%;
+    padding-top: -20px;
+    border: 1px solid rgb(85, 85, 255);
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    height: 80px;
+}
+ 
+nav h1{
+    color: #fff;
+    font-size: 32px;
+    padding-top: 15px;
+    padding-left: 70px;
+}
+
+nav ul{
+    display: flex;
+    gap: 40px;
+    margin-left: 580px;
+    align-items: center;
+    padding-top: -10px;
+}
+
+nav ul li{
+    display: flex;
+}
+
+nav ul li a{
+    display: flex;
+    color: #fff;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+nav ul li a:hover{
+    color: rgb(85, 85, 255);
+    transition: 0.3s;
+}
+
+.navbutton button{
+    margin-left: 40px;
+    margin-top: 20px;
+    border: none;
+    border: 1px solid  rgb(85, 85, 255);
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 16px;
+}
+
+.navbutton button:hover{
+    background-color: rgb(85, 85, 255);
+    cursor: pointer;
+    color: #fff;
+    transition: 0.3s ease;
+}
+
+/* my-hero-section */
+.hero{
+    background-color: #000;
+    height: 642px;
+    padding-top: 100px;
+    background-size: cover;
+    padding-left: 70px;
+}
+
+.heroparent{
+    display: flex;
+}
+
+.hero-text{
+    color: #fff;
+    margin-top: 70px;
+}
+
+.hero-text h1{
+    font-size: 50px;
+}
+
+.hero-text h3{
+    font-size: 30px;
+}
+.hero-text p{
+    font-size: 20px;
+    line-height: 40px;
+    margin-top: 20px;
+}
+
+.hero-img img{
+    margin-left: 180px;
+    margin-top: -50px;
+    border: 1px solid rgb(85, 85, 255);
+    border-radius: 16px;
+    height: 500px;
+    margin-top: 10px;
+}
+
+.hero-button button{
+    margin-top: 50px;
+    background-color: rgb(85, 85, 255);
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 16px;
+}
+
+.hero-button button:hover{
+    border: 1px solid rgb(85, 85, 255);
+    cursor: pointer;
+    color: #fff;
+    transition: 0.3s ease;
+    background-color: #000;
+}
+
+/* about-me */
+.about-me-text{
+    color: #fff;
+    padding-left: 80px;
+    padding-top: 180px;
+}
+
+.about-me-text h1{
+    font-size: 50px;
+    padding-bottom: 20px;
+}
+
+.about-me-text h4{
+    color: rgb(85, 85, 255);
+}
+
+.about-me-text p{
+    line-height: 32px;
+    font-size: 20px;
+}
+
+.about-meparent{
+    display: flex;
+}
+
+.about-me-img{
+    padding-left: 50px;
+    border: 1px solid rgb(85, 85, 255);
+    border-radius: 16px;
+    margin-left: 70px;
+    margin-top: 50px;
+    padding-top: -50px;
+}
+
+.about-icons{
+    display: flex;
+    padding-top: 20px;
+}
+
+.modern{
+    padding-left: 150px;
+}
